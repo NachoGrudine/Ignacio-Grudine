@@ -1,60 +1,93 @@
-# 👋 Sobre mí
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f2027,100:1e3a8a&height=180&section=header&text=Ignacio+Grudine&fontSize=44&fontColor=e6edf3&animation=fadeIn&fontAlignY=38&desc=Software+Developer&descAlignY=58&descSize=16&descColor=8b949e" width="100%"/>
 
-Desarrollador Backend Junior enfocado en el diseño y construcción de APIs REST y arquitectura de software. Formación sólida en .NET (C#) y Java (Spring Boot), con capacidad para desarrollar soluciones end-to-end gracias a conocimientos complementarios en Angular y bases de datos relacionales.
-
-
-
----
-
-# 🚀 Stack Tecnológico
-
-## 🛠 Backend Core
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-
-### Web Frameworks
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-
-### Data Access & ORM
-![Entity Framework](https://img.shields.io/badge/EF_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![LINQ](https://img.shields.io/badge/LINQ-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-
-### Testing
-![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Moq](https://img.shields.io/badge/Moq-blueviolet?style=for-the-badge)
-![JUnit5](https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=1200&color=3B82F6&center=true&vCenter=true&width=650&lines=.NET+%28C%23%29+%7C+Angular+%7C+SQL+Server;REST+APIs+%7C+EF+Core+%7C+Microservices;Always+learning+something+new" alt="Typing SVG" />
+</p>
 
 ---
 
-## 🎨 Frontend
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+Backend-focused Software Developer specialized in the **.NET ecosystem**, with end-to-end capabilities through **Angular**.
+I build REST APIs and web applications following clean architecture principles, with emphasis on code quality and testability.
+
+```
+Location   →  Córdoba, Argentina
+Education  →  Tecnicatura en Programación · UTN FRC
+Currently  →  Developing my thesis project
+```
 
 ---
 
-## 🗄️ Bases de Datos
-![SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+## Stack
+
+<details open>
+<summary><strong>.NET</strong></summary>
+<br>
+
+<img src="https://skillicons.dev/icons?i=cs,dotnet&theme=dark" />
+
+`ASP.NET Core` `Entity Framework Core` `LINQ`
+`FluentResults` `FluentValidation` `MinIO`
+
+**Testing** — `xUnit` `Moq` `FluentAssertions`
+
+</details>
+
+<details open>
+<summary><strong>Frontend</strong></summary>
+<br>
+
+<img src="https://skillicons.dev/icons?i=angular,ts,js,tailwind,html,css&theme=dark" />
+
+`Signals` `RxJS` `PrimeNG`
+
+</details>
+
+<details open>
+<summary><strong>Databases</strong></summary>
+<br>
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql&theme=dark" />
+
+`SQL Server` `PostgreSQL` `MySQL` `MongoDB`
+
+</details>
+
+<details open>
+<summary><strong>Cloud & DevOps</strong></summary>
+<br>
+
+<img src="https://skillicons.dev/icons?i=azure,docker,nginx,git,vercel&theme=dark" />
+
+`CI/CD` `GitFlow` `Scrum` `Jira`
+
+</details>
+
+<details>
+<summary><strong>AI & Productivity</strong></summary>
+<br>
+
+`Claude Code` `GitHub Copilot` `Gemini`
+
+</details>
+
+<details>
+<summary><strong>Java</strong> — complementary</summary>
+<br>
+
+<img src="https://skillicons.dev/icons?i=java&theme=dark" />
+
+`JUnit5` `Mockito`
+
+</details>
 
 ---
 
-## 🔧 Infraestructura & DevOps
-![Docker](https://img.shields.io/badge/docker-%232496ED.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
-
----
-
-## 📫 Contacto
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](http://linkedin.com/in/ignacio-grudine-580283323)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ignaciogrudine0@gmail.com)
+<p align="center">
+  <a href="http://linkedin.com/in/ignacio-grudine-580283323">
+    <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:ignaciogrudine0@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail&theme=dark" />
+  </a>
+</p>
